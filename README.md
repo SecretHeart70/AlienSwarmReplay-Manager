@@ -1,11 +1,11 @@
 # AlienSwarmReplay-Manager
 
 <div align="center">
- <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-db2777?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-db2777?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/EDITION-STANDARD-65a30d?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a> <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-16a34a?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-65a30d?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a> <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a>
  <br>
- <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-d97706?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/PROFILES-ISOLATED-dc2626?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
+ <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/DOWNLOAD-d97706?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-dc2626?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
 </div>
 
 AlienSwarmReplay-Manager is a comprehensive, cross‑platform tool designed to streamline the handling, organization, and playback of Alien Swarm replays. Whether you are a competitive player looking to analyze every engagement or a casual gamer wanting to relive your best moments, this manager offers a polished, user‑friendly experience that integrates seamlessly with the game’s existing replay system. The project is written in modern C++ with a Qt‑based GUI, ensuring a responsive interface while maintaining low overhead on system resources.
